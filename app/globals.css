@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #00D4FF;
+  --color-brand-secondary: #00FF88;
+  --color-brand-bg: #0A0A0A;
+  --color-card-bg: rgba(255, 255, 255, 0.08);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-space), ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer utilities {
+  .glass-card {
+    @apply bg-card-bg backdrop-blur-xl border border-white/10 rounded-3xl shadow-2xl;
+  }
+  
+  .glass-button {
+    @apply bg-white/5 hover:bg-white/10 active:bg-white/20 transition-all backdrop-blur-md border border-white/10;
+  }
+}
